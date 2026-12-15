@@ -1,6 +1,6 @@
 # Image backup report
 
-Last run: 2026-12-07T23:56:42Z
+Last run: 2026-12-15T07:48:41Z
 
 ## Wix images used by the site
 
@@ -15,8 +15,8 @@ Last run: 2026-12-07T23:56:42Z
 ## Supplier images loaded straight from other sites
 
 - Checked: 11869
-- Working: 11804
-- Broken (404/410): 56
+- Working: 11796
+- Broken (404/410): 64
 - Server refused the check (may still work for visitors): 1
 - Other errors: 8
 
