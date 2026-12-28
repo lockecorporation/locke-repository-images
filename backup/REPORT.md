@@ -1,6 +1,6 @@
 # Image backup report
 
-Last run: 2026-12-21T19:56:28Z
+Last run: 2026-12-28T20:56:10Z
 
 ## Wix images used by the site
 
@@ -15,9 +15,9 @@ Last run: 2026-12-21T19:56:28Z
 ## Supplier images loaded straight from other sites
 
 - Checked: 11869
-- Working: 11771
-- Broken (404/410): 75
+- Working: 11789
+- Broken (404/410): 71
 - Server refused the check (may still work for visitors): 1
-- Other errors: 22
+- Other errors: 8
 
 Details: `wix-manifest.csv` maps every Wix image to its copy here; `supplier-image-links.csv` lists each supplier link's status.
